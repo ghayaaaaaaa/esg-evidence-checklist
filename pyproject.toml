@@ -1,0 +1,16 @@
+[build-system]
+requires = ["setuptools>=68"]
+build-backend = "setuptools.build_meta"
+
+[project]
+name = "esg-evidence-checklist"
+version = "0.1.0"
+description = "Local aggregate coverage summaries for a synthetic ESG indicator table"
+requires-python = ">=3.11"
+dependencies = []
+
+[project.scripts]
+esg-checklist = "esg_checklist.cli:main"
+
+[tool.setuptools]
+packages = ["esg_checklist"]
